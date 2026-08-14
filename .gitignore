@@ -1,0 +1,25 @@
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== 运行时数据 (含登录会话/设备ID等敏感信息, 不提交) =====
+config.json
+session.json
+device_id.txt
+captcha.png
+battle_history.json
+battle_records.json
+logs/
+
+# ===== 打包产物 =====
+build/
+dist/
+*.spec
