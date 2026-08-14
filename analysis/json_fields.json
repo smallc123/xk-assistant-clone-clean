@@ -1,0 +1,19 @@
+{
+  "total_json_fields": 0,
+  "pomelo_classes_count": 0,
+  "proxy_classes_count": 4,
+  "fields_by_category": {
+    "farm": [],
+    "battle": [],
+    "exchange": [],
+    "account": [],
+    "pet": [],
+    "game": [],
+    "mine": [],
+    "mail": [],
+    "bag": [],
+    "crypto": [],
+    "general": []
+  },
+  "pomelo_class_strings": {}
+}

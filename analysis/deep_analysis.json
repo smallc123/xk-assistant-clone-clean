@@ -1,0 +1,2512 @@
+{
+  "deep_analysis": {
+    "Lq1/n;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [],
+      "interesting_invokes": [
+        "Ljava/nio/ByteBuffer;->getDouble()D"
+      ],
+      "json_put_patterns": []
+    },
+    "Lq1/m;": {
+      "total_methods": 25,
+      "routes": [
+        "proxy.account.fastlogin",
+        "proxy.account.keyexchangefinish",
+        "proxy.account.keyexchangestart",
+        "proxy.account.login",
+        "proxy.account.sendverificationcode"
+      ],
+      "interesting_strings": [
+        " HTTP/1.1",
+        " 返回 ",
+        "-----BEGIN PUBLIC KEY-----",
+        "-----END PUBLIC KEY-----",
+        "0.0.1",
+        "AES",
+        "AES/CBC/PKCS5Padding",
+        "Cannot send ",
+        "Closing connection due to no pong received: {}",
+        "Connection",
+        "Connection lost timer deactivated",
+        "Connection lost timer restarted",
+        "Connection lost timer started",
+        "Connection lost timer stopped",
+        "Exception during connection lost restart",
+        "Exception in startHandshake",
+        "GET ",
+        "HTTPS",
+        "Handshake data rejected by client.",
+        "Host",
+        "Pomelo route 太长",
+        "Pomelo 握手失败",
+        "Pomelo 握手被拒绝",
+        "Pomelo 握手超时",
+        "RSA",
+        "RSA/ECB/PKCS1Padding",
+        "Salted__",
+        "Sec-WebSocket-Extensions",
+        "Sec-WebSocket-Key",
+        "Sec-WebSocket-Protocol",
+        "Sec-WebSocket-Version",
+        "The connection was closed because the other endpoint did not respond with a pong in time. For more information check: https://github.com/TooTallNate/Java-WebSocket/wiki/Lost-connection-detection",
+        "Trying to ping a non open connection: {}",
+        "Upgrade",
+        "User-Agent",
+        "WebSocketClient objects are not reuseable",
+        "WebSocketConnectReadThread-",
+        "You cannot initialize a reconnect out of the websocket thread. Use reconnect in another thread to ensure a successful cleanup.",
+        "\\s+",
+        "code",
+        "disconnected",
+        "heartbeat",
+        "idle",
+        "invalid OpenSSL Salted__ payload",
+        "js-websocket",
+        "nonce",
+        "onAssetChange",
+        "onBattleNewRound",
+        "onBattleResult",
+        "onBattleRoomListPush",
+        "onBattleRoomUpdate",
+        "onBattleStakeBet",
+        "onBattleStakeRoomDetail",
+        "onBattleSwitchRoom",
+        "onMailUnread",
+        "onMineProduction",
+        "onPreparePing(WebSocket) returned null. PingFrame to sent can",
+        "proxy.account.fastlogin",
+        "proxy.account.keyexchangefinish",
+        "proxy.account.keyexchangestart",
+        "proxy.account.login",
+        "proxy.account.sendverificationcode",
+        "rejected because of ",
+        "rsa",
+        "sessionKey",
+        "success",
+        "sys",
+        "timestamp",
+        "truncated Pomelo id",
+        "type",
+        "uid",
+        "unknown role",
+        "unknown scheme: ",
+        "user",
+        "version",
+        "websocket",
+        "websocket-sharp/1.0",
+        "ws://gameapi.xkpet.com:3250",
+        "wss",
+        "密钥交换超时",
+        "尚未完成密钥交换",
+        "快速登录 Token 为空",
+        "快速登录响应缺少用户 ID",
+        "服务器拒绝了密钥交换",
+        "游戏服务器结束了当前会话",
+        "游戏连接尚未完成握手",
+        "游戏连接已关闭",
+        "游戏连接已关闭: ",
+        "登录响应缺少用户 ID",
+        "短信验证码发送失败",
+        "连接游戏服务器超时"
+      ],
+      "interesting_invokes": [
+        "Ljava/io/InputStream;->read([B)I",
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B",
+        "Ljava/lang/Thread;->getId()J",
+        "Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/net/InetAddress;->getByName(Ljava/lang/String;)Ljava/net/InetAddress;",
+        "Ljava/net/InetSocketAddress;-><init>(Ljava/net/InetAddress; I)V",
+        "Ljava/net/InetSocketAddress;->createUnresolved(Ljava/lang/String; I)Ljava/net/InetSocketAddress;",
+        "Ljava/net/Socket;-><init>(Ljava/net/Proxy;)V",
+        "Ljava/net/Socket;->close()V",
+        "Ljava/net/Socket;->connect(Ljava/net/SocketAddress; I)V",
+        "Ljava/net/Socket;->getInputStream()Ljava/io/InputStream;",
+        "Ljava/net/Socket;->getOutputStream()Ljava/io/OutputStream;",
+        "Ljava/net/Socket;->isClosed()Z",
+        "Ljava/net/Socket;->isConnected()Z",
+        "Ljava/net/Socket;->setReuseAddress(Z)V",
+        "Ljava/net/Socket;->setTcpNoDelay(Z)V",
+        "Ljava/net/URI;->getHost()Ljava/lang/String;",
+        "Ljava/net/URI;->getPort()I",
+        "Ljava/net/URI;->getRawPath()Ljava/lang/String;",
+        "Ljava/net/URI;->getRawQuery()Ljava/lang/String;",
+        "Ljava/net/URI;->getScheme()Ljava/lang/String;",
+        "Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;",
+        "Ljava/security/KeyFactory;->getInstance(Ljava/lang/String;)Ljava/security/KeyFactory;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;",
+        "Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;",
+        "Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;",
+        "Ljava/util/TreeMap;->putAll(Ljava/util/Map;)V",
+        "Ljava/util/concurrent/CompletableFuture;->get(J Ljava/util/concurrent/TimeUnit;)Ljava/lang/Object;",
+        "Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I",
+        "Ljavax/crypto/Cipher;->getInstance(Ljava/lang/String;)Ljavax/crypto/Cipher;",
+        "Ljavax/net/ssl/SSLSocket;->getSSLParameters()Ljavax/net/ssl/SSLParameters;",
+        "Ljavax/net/ssl/SSLSocket;->setSSLParameters(Ljavax/net/ssl/SSLParameters;)V",
+        "Ljavax/net/ssl/SSLSocketFactory;->createSocket(Ljava/net/Socket; Ljava/lang/String; I Z)Ljava/net/Socket;",
+        "Ljavax/net/ssl/SSLSocketFactory;->getDefault()Ljavax/net/SocketFactory;",
+        "Lorg/json/JSONObject;-><init>()V",
+        "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+        "Lorg/json/JSONObject;->optInt(Ljava/lang/String; I)I",
+        "Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I",
+        "Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; J)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->toString()Ljava/lang/String;"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "<init>",
+          "strings": [
+            "ws://gameapi.xkpet.com:3250",
+            "User-Agent",
+            "websocket-sharp/1.0",
+            "Connection lost timer stopped",
+            "Connection lost timer restarted",
+            "Exception during connection lost restart"
+          ],
+          "put_calls": [
+            "Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+            "Ljava/util/TreeMap;->putAll(Ljava/util/Map;)V"
+          ]
+        },
+        {
+          "method": "d",
+          "strings": [
+            "WebSocketConnectReadThread-",
+            "You cannot initialize a reconnect out of the websocket thread. Use reconnect in another thread to ensure a successful cleanup.",
+            "type",
+            "js-websocket",
+            "version",
+            "0.0.1",
+            "rsa",
+            "sys",
+            "user",
+            "Pomelo 握手失败",
+            "Pomelo 握手超时",
+            "连接游戏服务器超时",
+            "WebSocketClient objects are not reuseable"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->toString()Ljava/lang/String;"
+          ]
+        },
+        {
+          "method": "h",
+          "strings": [
+            "proxy.account.keyexchangestart",
+            "密钥交换超时",
+            "sessionKey",
+            "nonce",
+            "uid",
+            "timestamp",
+            "-----BEGIN PUBLIC KEY-----",
+            "-----END PUBLIC KEY-----",
+            "\\s+",
+            "RSA/ECB/PKCS1Padding",
+            "RSA",
+            "proxy.account.keyexchangefinish",
+            "服务器拒绝了密钥交换"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; J)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; J)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->toString()Ljava/lang/String;"
+          ]
+        },
+        {
+          "method": "m",
+          "strings": [
+            "sys",
+            "code",
+            "heartbeat",
+            "Pomelo 握手被拒绝",
+            "游戏服务器结束了当前会话"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+            "Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I",
+            "Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->optInt(Ljava/lang/String; I)I"
+          ]
+        },
+        {
+          "method": "r",
+          "strings": [
+            " 返回 ",
+            "Pomelo route 太长",
+            "游戏连接尚未完成握手"
+          ],
+          "put_calls": [
+            "Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;"
+          ]
+        },
+        {
+          "method": "run",
+          "strings": [
+            "wss",
+            "HTTPS"
+          ],
+          "put_calls": [
+            "Ljava/net/Socket;->getInputStream()Ljava/io/InputStream;",
+            "Ljava/net/Socket;->getOutputStream()Ljava/io/OutputStream;",
+            "Ljava/io/InputStream;->read([B)I"
+          ]
+        },
+        {
+          "method": "u",
+          "strings": [
+            "Host",
+            "websocket",
+            "Upgrade",
+            "Connection",
+            "Sec-WebSocket-Key",
+            "Sec-WebSocket-Version",
+            "13",
+            "Sec-WebSocket-Extensions",
+            "Sec-WebSocket-Protocol",
+            "GET ",
+            " HTTP/1.1",
+            "\r\n",
+            ": ",
+            "unknown role",
+            "Exception in startHandshake",
+            "rejected because of ",
+            "Handshake data rejected by client."
+          ],
+          "put_calls": [
+            "Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;"
+          ]
+        }
+      ]
+    },
+    "Lq1/j;": {
+      "total_methods": 89,
+      "routes": [
+        "proxy.account.assetrecord",
+        "proxy.account.getimagecaptcha",
+        "proxy.account.gift",
+        "proxy.account.giftfeerate",
+        "proxy.account.userinfo",
+        "proxy.bag.list",
+        "proxy.battle.record",
+        "proxy.battle.stakeratio",
+        "proxy.battle.switchroom",
+        "proxy.exchange.cancelorder",
+        "proxy.exchange.createorder",
+        "proxy.exchange.farmboard",
+        "proxy.exchange.listorders",
+        "proxy.exchange.mytrades",
+        "proxy.exchange.orderdetail",
+        "proxy.exchange.pricepoints",
+        "proxy.exchange.takeorder",
+        "proxy.farm.activatedogbuff",
+        "proxy.farm.activatestatue",
+        "proxy.farm.clearplot",
+        "proxy.farm.convert",
+        "proxy.farm.convertview",
+        "proxy.farm.feeddoghouse",
+        "proxy.farm.harvest",
+        "proxy.farm.overview",
+        "proxy.farm.shopitem",
+        "proxy.farm.shopview",
+        "proxy.farm.sow",
+        "proxy.farm.upgradehouse",
+        "proxy.farm.upgradeplot",
+        "proxy.farm.usedisastertool",
+        "proxy.farm.usefertilizer",
+        "proxy.gamehall.gameenter",
+        "proxy.gamehall.gamelist",
+        "proxy.mail.claimall",
+        "proxy.mail.detail",
+        "proxy.mail.list",
+        "proxy.mine.claimkeys",
+        "proxy.mine.claimproduction",
+        "proxy.mine.list",
+        "proxy.mine.opens",
+        "proxy.petprodline.claimproduction",
+        "proxy.petprodline.totalproduction"
+      ],
+      "interesting_strings": [
+        " 变为 ",
+        " 期自动下注已提交，请勿重复下注",
+        " 未完成，请勿重复整笔下注",
+        "%.1f",
+        "%02x",
+        "****",
+        "[0-9a-fA-F]{32}",
+        "\\d+:\\d+",
+        "amount",
+        "assistant_history_",
+        "captcha failed",
+        "closed",
+        "countdown",
+        "createdAt",
+        "crystalReward",
+        "device_id",
+        "disconnected",
+        "expired",
+        "game is not open",
+        "global stock is insufficient",
+        "idle",
+        "invalid captcha",
+        "invalid token",
+        "issue",
+        "keyReward",
+        "last_auto_bet_key",
+        "planet",
+        "please try later",
+        "please wait",
+        "profit",
+        "proxy.account.assetrecord",
+        "proxy.account.getimagecaptcha",
+        "proxy.account.gift",
+        "proxy.account.giftfeerate",
+        "proxy.account.userinfo",
+        "proxy.bag.list",
+        "proxy.battle.record",
+        "proxy.battle.stakeratio",
+        "proxy.battle.switchroom",
+        "proxy.exchange.cancelorder",
+        "proxy.exchange.createorder",
+        "proxy.exchange.farmboard",
+        "proxy.exchange.listorders",
+        "proxy.exchange.mytrades",
+        "proxy.exchange.orderdetail",
+        "proxy.exchange.pricepoints",
+        "proxy.exchange.takeorder",
+        "proxy.farm.activatedogbuff",
+        "proxy.farm.activatestatue",
+        "proxy.farm.clearplot",
+        "proxy.farm.convert",
+        "proxy.farm.convertview",
+        "proxy.farm.feeddoghouse",
+        "proxy.farm.harvest",
+        "proxy.farm.overview",
+        "proxy.farm.shopitem",
+        "proxy.farm.shopview",
+        "proxy.farm.sow",
+        "proxy.farm.upgradehouse",
+        "proxy.farm.upgradeplot",
+        "proxy.farm.usedisastertool",
+        "proxy.farm.usefertilizer",
+        "proxy.gamehall.gameenter",
+        "proxy.gamehall.gamelist",
+        "proxy.mail.claimall",
+        "proxy.mail.detail",
+        "proxy.mail.list",
+        "proxy.mine.claimkeys",
+        "proxy.mine.claimproduction",
+        "proxy.mine.list",
+        "proxy.mine.opens",
+        "proxy.petprodline.claimproduction",
+        "proxy.petprodline.totalproduction",
+        "purchase limit",
+        "read_mail_ids_",
+        "records",
+        "request too frequent",
+        "result",
+        "sendverificationcode",
+        "settlements",
+        "settling",
+        "source",
+        "stake",
+        "token not found",
+        "too frequent",
+        "unauthorized",
+        "user limit",
+        "verification code already",
+        "verify image captcha failed",
+        "waiting",
+        "won",
+        "xk-asset-init",
+        "xk-session-init",
+        "xk_direct",
+        "下注响应超时，结果待确认；为避免重复下注，本期不会重试",
+        "下注失败",
+        "下注数量必须在 0.1 到 1000 之间",
+        "下注数量最多只能保留 1 位小数",
+        "下注部分成功：已确认 ",
+        "不能赠送给自己",
+        "今日个人抢购额度已用完",
+        "余额不足，需要 ",
+        "全服库存已抢完，请明日零点后再试",
+        "农场集市加载失败",
+        "切换星球失败",
+        "创建求购单失败",
+        "加载交易订单失败",
+        "加载交易记录失败",
+        "加载农场行情失败",
+        "加载历史价格失败",
+        "加载收支记录失败",
+        "加载星空农场失败",
+        "加载星空家园失败",
+        "加载星空矿山失败",
+        "加载赠送手续费失败",
+        "加载邮件失败",
+        "加载邮件详情失败",
+        "单次赠送不能少于 ",
+        "发送短信验证码失败",
+        "喂狗粮失败，结果不确定时请先刷新农场",
+        "图片验证码请求过于频繁，请稍后重试",
+        "图片验证码错误，请重新输入",
+        "土地升级失败，结果不确定时请先刷新农场",
+        "尚未获取当前期号",
+        "开启矿脉失败，结果不确定时请先刷新",
+        "当前期号已从 ",
+        "当前阶段不可下注",
+        "快速兑换提交失败",
+        "快速抢购提交失败",
+        "成交失败，结果不确定时请先刷新",
+        "房屋升级失败，结果不确定时请先刷新农场",
+        "抢购失败，请刷新集市后重试",
+        "撤销订单失败，结果不确定时请先刷新",
+        "收获失败，结果不确定时请先刷新田地",
+        "施肥失败，结果不确定时请先刷新田地",
+        "星空用户",
+        "本期已停止下注",
+        "查询订单失败",
+        "查询赠送用户失败",
+        "没有找到该用户",
+        "游戏连接不可用，请稍后重试",
+        "游戏连接不可用，请重新登录",
+        "激活神像失败，结果不确定时请先刷新农场",
+        "狗窝只能使用苹果或梨投喂",
+        "狗窝投喂失败，结果不确定时请先刷新农场",
+        "登录游戏服务失败",
+        "短信验证码请求过于频繁，请稍后重试",
+        "矿位已满",
+        "种植失败，结果不确定时请先刷新田地",
+        "获取图片验证码失败",
+        "订单号不正确",
+        "请先登录后再下注",
+        "请先登录游戏账号",
+        "请先获取图片验证码",
+        "请输入正确的对方 ID",
+        "请输入正确的订单号",
+        "请选择星球",
+        "赠送失败，结果不确定时请先查看余额和邮件",
+        "赠送资产类型不正确",
+        "邮件编号不正确",
+        "钻石兑换失败，结果不确定时请先刷新",
+        "铲除失败，结果不确定时请先刷新田地",
+        "除虫失败，结果不确定时请先刷新田地",
+        "领取家园产出失败，结果不确定时请先刷新",
+        "领取晶体矿累计奖励失败，结果不确定时请先刷新",
+        "领取矿山产出失败，结果不确定时请先刷新",
+        "领取邮件附件失败，结果不确定时请刷新",
+        "验证码响应缺少图片",
+        "，剩余 ",
+        "，本期下注已取消"
+      ],
+      "interesting_invokes": [
+        "Landroid/content/Context;->getSharedPreferences(Ljava/lang/String; I)Landroid/content/SharedPreferences;",
+        "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;",
+        "Landroid/content/SharedPreferences$Editor;->putStringSet(Ljava/lang/String; Ljava/util/Set;)Landroid/content/SharedPreferences$Editor;",
+        "Landroid/content/SharedPreferences;->getString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+        "Landroid/content/SharedPreferences;->getStringSet(Ljava/lang/String; Ljava/util/Set;)Ljava/util/Set;",
+        "Ljava/lang/Long;->parseLong(Ljava/lang/String;)J",
+        "Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;",
+        "Ljava/util/EnumMap;->get(Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/EnumMap;->put(Ljava/lang/Enum; Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/EnumMap;->putAll(Ljava/util/Map;)V",
+        "Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/HashMap;->putAll(Ljava/util/Map;)V",
+        "Ljava/util/List;->get(I)Ljava/lang/Object;",
+        "Lorg/json/JSONArray;-><init>()V",
+        "Lorg/json/JSONArray;->length()I",
+        "Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;",
+        "Lorg/json/JSONArray;->put(Ljava/lang/Object;)Lorg/json/JSONArray;",
+        "Lorg/json/JSONObject;-><init>()V",
+        "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+        "Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z",
+        "Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D",
+        "Lorg/json/JSONObject;->optInt(Ljava/lang/String; I)I",
+        "Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I",
+        "Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J",
+        "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; D)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; I)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; J)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; Z)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->toString()Ljava/lang/String;"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "<init>",
+          "strings": [
+            "idle",
+            "xk_direct",
+            "device_id",
+            "[0-9a-fA-F]{32}",
+            "%02x",
+            "device_id",
+            "last_auto_bet_key",
+            "\\d+:\\d+"
+          ],
+          "put_calls": [
+            "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;"
+          ]
+        },
+        {
+          "method": "A0",
+          "strings": [
+            "waiting",
+            "countdown"
+          ],
+          "put_calls": [
+            "Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+            "Ljava/util/EnumMap;->put(Ljava/lang/Enum; Ljava/lang/Object;)Ljava/lang/Object;"
+          ]
+        },
+        {
+          "method": "G0",
+          "strings": [
+            "assistant_history_",
+            "records",
+            "source",
+            "自动",
+            "自动",
+            "手动",
+            "issue",
+            "planet",
+            "amount",
+            "createdAt",
+            "settlements",
+            "issue",
+            "stake",
+            "crystalReward",
+            "keyReward",
+            "profit",
+            "won"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+            "Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;",
+            "Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I",
+            "Lorg/json/JSONObject;->optInt(Ljava/lang/String; I)I",
+            "Lorg/json/JSONObject;->optDouble(Ljava/lang/String;)D",
+            "Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J",
+            "Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;",
+            "Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;"
+          ]
+        },
+        {
+          "method": "I0",
+          "strings": [
+            "assistant_history_",
+            "自动",
+            "手动",
+            "issue",
+            "planet",
+            "amount",
+            "source",
+            "createdAt",
+            "issue",
+            "stake",
+            "crystalReward",
+            "keyReward",
+            "profit",
+            "won",
+            "records",
+            "settlements"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; I)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; I)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; D)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; J)Lorg/json/JSONObject;",
+            "Lorg/json/JSONArray;->put(Ljava/lang/Object;)Lorg/json/JSONArray;",
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; I)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; D)Lorg/json/JSONObject;"
+          ]
+        },
+        {
+          "method": "J0",
+          "strings": [
+            "第 ",
+            "自动",
+            "last_auto_bet_key",
+            " 期自动下注已提交，请勿重复下注",
+            "proxy.battle.switchroom",
+            "proxy.battle.stakeratio",
+            "下注响应超时，结果待确认；为避免重复下注，本期不会重试",
+            "下注失败",
+            "下注部分成功：已确认 ",
+            "，剩余 ",
+            " 未完成，请勿重复整笔下注"
+          ],
+          "put_calls": [
+            "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;"
+          ]
+        },
+        {
+          "method": "L0",
+          "strings": [
+            "read_mail_ids_"
+          ],
+          "put_calls": [
+            "Landroid/content/SharedPreferences$Editor;->putStringSet(Ljava/lang/String; Ljava/util/Set;)Landroid/content/SharedPreferences$Editor;"
+          ]
+        },
+        {
+          "method": "r0",
+          "strings": [
+            "countdown",
+            "result",
+            "waiting"
+          ],
+          "put_calls": [
+            "Ljava/util/EnumMap;->put(Ljava/lang/Enum; Ljava/lang/Object;)Ljava/lang/Object;",
+            "Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+            "Ljava/util/EnumMap;->put(Ljava/lang/Enum; Ljava/lang/Object;)Ljava/lang/Object;",
+            "Ljava/util/EnumMap;->putAll(Ljava/util/Map;)V",
+            "Ljava/util/HashMap;->putAll(Ljava/util/Map;)V"
+          ]
+        },
+        {
+          "method": "u0",
+          "strings": [
+            "waiting",
+            "countdown"
+          ],
+          "put_calls": [
+            "Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+            "Ljava/util/EnumMap;->put(Ljava/lang/Enum; Ljava/lang/Object;)Ljava/lang/Object;"
+          ]
+        }
+      ]
+    },
+    "Lq1/e;": {
+      "total_methods": 79,
+      "routes": [],
+      "interesting_strings": [
+        "anonymous",
+        "countdown",
+        "disconnected",
+        "result",
+        "settling"
+      ],
+      "interesting_invokes": [
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/util/EnumMap;->put(Ljava/lang/Enum; Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/List;->get(I)Ljava/lang/Object;",
+        "Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "G",
+          "strings": [
+            "disconnected"
+          ],
+          "put_calls": [
+            "Ljava/util/EnumMap;->put(Ljava/lang/Enum; Ljava/lang/Object;)Ljava/lang/Object;"
+          ]
+        }
+      ]
+    },
+    "Lq1/a;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [],
+      "interesting_invokes": [],
+      "json_put_patterns": []
+    },
+    "Lo1/w;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [
+        "\n\n已有下注将整体迁移，不会追加金额。",
+        " 晶体\n从",
+        " 钥匙，确认领取？",
+        "/50",
+        "ID ",
+        "MM-dd HH:mm:ss",
+        "arena-ui",
+        "产出 ",
+        "仅切换",
+        "会员凭证",
+        "农场自动化日志",
+        "切换到",
+        "当前可领取 ",
+        "按时间倒序显示，重试原因与执行结果都会保留",
+        "暂无运行日志",
+        "本期已下注 ",
+        "确认切换星球",
+        "确认开启",
+        "确认续费",
+        "确认领取",
+        "确认领取当前全部萌宠产出？",
+        "筛选收支类型",
+        "请先在“我的”连接游戏账号",
+        "请先登录并保持游戏连接",
+        "输入新的续费卡密可叠加有效期，永久会员无需续费。",
+        "输入续费卡密",
+        "退出登录",
+        "退出登录，农场自动化已停止",
+        "选择后由游戏服务端重新查询",
+        "选择投入数量",
+        "领取累计奖励",
+        "领取萌宠产出"
+      ],
+      "interesting_invokes": [
+        "Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;",
+        "Landroid/app/Dialog;->getWindow()Landroid/view/Window;",
+        "Landroid/app/Dialog;->requestWindowFeature(I)Z",
+        "Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;",
+        "Landroid/widget/LinearLayout$LayoutParams;-><init>(I I F)V",
+        "Landroid/widget/LinearLayout$LayoutParams;-><init>(I I)V",
+        "Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V",
+        "Landroid/widget/LinearLayout;->setOrientation(I)V",
+        "Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V",
+        "Landroid/widget/ScrollView;->addView(Landroid/view/View; Landroid/view/ViewGroup$LayoutParams;)V",
+        "Landroid/widget/ScrollView;->setFillViewport(Z)V",
+        "Landroid/widget/TextView;->setGravity(I)V",
+        "Landroid/widget/TextView;->setLineSpacing(F F)V",
+        "Landroid/widget/TextView;->setPadding(I I I I)V",
+        "Landroid/widget/Toast;->show()V",
+        "Lb0/k;->b(Lcom/xingkong/assistant/MainActivity; I)Landroid/widget/LinearLayout;",
+        "Lb0/k;->f(Lcom/xingkong/assistant/MainActivity; I)Landroid/widget/LinearLayout;",
+        "Lcom/xingkong/assistant/MainActivity;->E(Ljava/lang/CharSequence; I)Landroid/widget/Toast;",
+        "Lcom/xingkong/assistant/MainActivity;->L0()Landroid/widget/LinearLayout$LayoutParams;",
+        "Lcom/xingkong/assistant/MainActivity;->N1(Landroid/app/Dialog; Landroid/widget/LinearLayout;)V",
+        "Lcom/xingkong/assistant/MainActivity;->Z(I Ljava/lang/String;)Landroid/widget/Button;",
+        "Lcom/xingkong/assistant/MainActivity;->a0()Landroid/widget/LinearLayout;",
+        "Lcom/xingkong/assistant/MainActivity;->s2(Ljava/lang/String; F I I)Landroid/widget/TextView;",
+        "Le/k;->getResources()Landroid/content/res/Resources;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;",
+        "Ljava/util/Locale;->getDefault()Ljava/util/Locale;",
+        "Lr1/c;->c(Landroid/content/Context; Ljava/lang/String; Z)Landroid/widget/Button;",
+        "Lr1/c;->g(Landroid/content/Context; Ljava/lang/String;)Landroid/widget/EditText;",
+        "Lr1/c;->h(Landroid/content/Context; Ljava/lang/String; F I I)Landroid/widget/TextView;"
+      ],
+      "json_put_patterns": []
+    },
+    "Lo1/d;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [
+        "一手价低到高",
+        "一手价高到低",
+        "全部作物",
+        "全部方向",
+        "出售单",
+        "天山雪莲",
+        "房屋升级成功",
+        "排序方式",
+        "星空战舰",
+        "最新挂单",
+        "求购单",
+        "看护犬已激活",
+        "订单方向",
+        "选择作物"
+      ],
+      "interesting_invokes": [
+        "Landroid/view/View;->getTop()I",
+        "Landroid/widget/ScrollView;->smoothScrollTo(I I)V"
+      ],
+      "json_put_patterns": []
+    },
+    "Lo1/a;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [
+        "矿脉开启成功"
+      ],
+      "interesting_invokes": [
+        "Landroid/widget/Toast;->show()V",
+        "Lcom/xingkong/assistant/MainActivity;->E(Ljava/lang/CharSequence; I)Landroid/widget/Toast;"
+      ],
+      "json_put_patterns": []
+    },
+    "Lr1/c;": {
+      "total_methods": 17,
+      "routes": [],
+      "interesting_strings": [
+        " · 已激活",
+        " · 有效至 ",
+        " · 永久有效",
+        "-----BEGIN PUBLIC KEY-----",
+        "-----END PUBLIC KEY-----",
+        "RSA",
+        "SHA256withRSA",
+        "\\s+",
+        "app.member",
+        "exp",
+        "installation",
+        "material",
+        "refresh_ciphertext",
+        "refresh_compatibility",
+        "sans",
+        "scopes",
+        "session_ciphertext",
+        "session_compatibility",
+        "会员凭证待验证",
+        "会员授权",
+        "会员授权已失效，请重新验证",
+        "会员版",
+        "会员租约已过期",
+        "会员租约权限不完整",
+        "会员租约格式无效",
+        "会员租约签名无效",
+        "会员租约设备不匹配",
+        "套餐未包含会员版访问权限",
+        "激活会员后才能使用会员版功能",
+        "激活并进入",
+        "输入会员卡密",
+        "重试已保存的会员凭证"
+      ],
+      "interesting_invokes": [
+        "Landroid/app/Dialog;->getWindow()Landroid/view/Window;",
+        "Landroid/app/Dialog;->requestWindowFeature(I)Z",
+        "Landroid/content/Context;->getApplicationContext()Landroid/content/Context;",
+        "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;",
+        "Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;",
+        "Landroid/content/res/Resources;->getSystem()Landroid/content/res/Resources;",
+        "Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;",
+        "Landroid/widget/Button;-><init>(Landroid/content/Context;)V",
+        "Landroid/widget/EditText;-><init>(Landroid/content/Context;)V",
+        "Landroid/widget/LinearLayout$LayoutParams;-><init>(I I)V",
+        "Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V",
+        "Landroid/widget/LinearLayout;->setOrientation(I)V",
+        "Landroid/widget/TextView;-><init>(Landroid/content/Context;)V",
+        "Landroid/widget/TextView;->setAllCaps(Z)V",
+        "Landroid/widget/TextView;->setGravity(I)V",
+        "Landroid/widget/TextView;->setHint(Ljava/lang/CharSequence;)V",
+        "Landroid/widget/TextView;->setHintTextColor(I)V",
+        "Landroid/widget/TextView;->setPadding(I I I I)V",
+        "Landroid/widget/TextView;->setSingleLine(Z)V",
+        "Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V",
+        "Landroid/widget/TextView;->setTextColor(I)V",
+        "Landroid/widget/TextView;->setTextSize(F)V",
+        "Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface; I)V",
+        "Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V",
+        "Le/k;->getResources()Landroid/content/res/Resources;",
+        "Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/lang/ref/Reference;->get()Ljava/lang/Object;",
+        "Ljava/security/KeyFactory;->getInstance(Ljava/lang/String;)Ljava/security/KeyFactory;",
+        "Ljava/security/Signature;->getInstance(Ljava/lang/String;)Ljava/security/Signature;",
+        "Lorg/json/JSONArray;->length()I",
+        "Lorg/json/JSONArray;->optString(I)Ljava/lang/String;",
+        "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+        "Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;",
+        "Lorg/json/JSONObject;->optLong(Ljava/lang/String; J)J",
+        "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+        "Lr1/c;->c(Landroid/content/Context; Ljava/lang/String; Z)Landroid/widget/Button;",
+        "Lr1/c;->g(Landroid/content/Context; Ljava/lang/String;)Landroid/widget/EditText;",
+        "Lr1/c;->h(Landroid/content/Context; Ljava/lang/String; F I I)Landroid/widget/TextView;"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "a",
+          "strings": [
+            "\\.",
+            "SHA256withRSA",
+            "-----BEGIN PUBLIC KEY-----",
+            "-----END PUBLIC KEY-----",
+            "\\s+",
+            "RSA",
+            "exp",
+            "installation",
+            "scopes",
+            "app.member",
+            "material",
+            "会员租约权限不完整",
+            "会员租约设备不匹配",
+            "会员租约已过期",
+            "会员租约签名无效",
+            "会员租约格式无效"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+            "Lorg/json/JSONObject;->optLong(Ljava/lang/String; J)J",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+          ]
+        },
+        {
+          "method": "e",
+          "strings": [
+            "app.member",
+            "session_ciphertext",
+            "session_compatibility",
+            "refresh_ciphertext",
+            "refresh_compatibility",
+            "session_ciphertext",
+            "session_compatibility",
+            "refresh_ciphertext",
+            "refresh_compatibility",
+            "套餐未包含会员版访问权限"
+          ],
+          "put_calls": [
+            "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;",
+            "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;",
+            "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;",
+            "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;"
+          ]
+        }
+      ]
+    },
+    "Lr1/a;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [
+        "/public/membership/redeem",
+        "POST",
+        "code"
+      ],
+      "interesting_invokes": [
+        "Landroidx/activity/result/c;->m(Lorg/json/JSONObject;)Lr1/e;",
+        "Landroidx/activity/result/c;->p(Ljava/lang/String; Ljava/lang/String; Lorg/json/JSONObject; Ljava/lang/String;)Lorg/json/JSONObject;",
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Lorg/json/JSONObject;-><init>()V",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+        "Lr1/b;-><init>(Landroid/widget/Button; Landroid/widget/TextView; Ljava/lang/Exception; I)V"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "run",
+          "strings": [
+            "POST",
+            "/public/membership/redeem",
+            "code"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Landroidx/activity/result/c;->p(Ljava/lang/String; Ljava/lang/String; Lorg/json/JSONObject; Ljava/lang/String;)Lorg/json/JSONObject;",
+            "Landroidx/activity/result/c;->m(Lorg/json/JSONObject;)Lr1/e;"
+          ]
+        }
+      ]
+    },
+    "Lr1/b;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [
+        "会员凭证验证失败",
+        "会员授权失败",
+        "再次尝试",
+        "再次重试会员凭证",
+        "激活并进入",
+        "续费失败，请检查卡密"
+      ],
+      "interesting_invokes": [
+        "Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V",
+        "Landroid/widget/TextView;->setTextColor(I)V"
+      ],
+      "json_put_patterns": []
+    },
+    "Ll2/a;": {
+      "total_methods": 20,
+      "routes": [],
+      "interesting_strings": [
+        " RSV2: ",
+        " RSV3: ",
+        " Status line: ",
+        " extension: ",
+        " max frame size: ",
+        " protocol: ",
+        "101",
+        "258EAFA5-E914-47DA-95CA-C5AB0DC85B11",
+        "Connection",
+        "Continuous frame sequence not completed.",
+        "Continuous frame sequence was not started.",
+        "GET",
+        "HTTP/1.1",
+        "Incomplete frame: maxpacketsize < realpacketsize",
+        "Invalid frame: more than 125 octets",
+        "Invalid request method received: ",
+        "Invalid status code received: ",
+        "Invalid status line received: ",
+        "Negative count",
+        "Payload limit reached.",
+        "Payload limit reached. Allowed: {} Current: {}",
+        "Payloadsize is to big...",
+        "Payloadsize is to little...",
+        "Previous continuous frame sequence not completed.",
+        "Protocol error: Continuous frame sequence not completed.",
+        "Protocol error: Continuous frame sequence was not started.",
+        "Protocol error: Payload is not UTF8",
+        "Protocol error: Previous continuous frame sequence not completed.",
+        "Runtime exception during onWebsocketMessage",
+        "SHA1",
+        "Sec-WebSocket-Accept",
+        "Sec-WebSocket-Extensions",
+        "Sec-WebSocket-Key",
+        "Sec-WebSocket-Protocol",
+        "Sec-WebSocket-Version",
+        "Supplied opcode is invalid",
+        "Unknown opcode ",
+        "Upgrade",
+        "^ +",
+        "acceptHandshake - Matching protocol found: {}",
+        "acceptHandshakeAsClient - Matching extension found: {}",
+        "acceptHandshakeAsClient - Missing Sec-WebSocket-Key or Sec-WebSocket-Accept",
+        "acceptHandshakeAsClient - Missing/wrong upgrade or connection in handshake.",
+        "acceptHandshakeAsClient - No matching extension or protocol found.",
+        "acceptHandshakeAsClient - Wrong key for Sec-WebSocket-Key.",
+        "acceptHandshakeAsServer - Matching extension found: {}",
+        "acceptHandshakeAsServer - No matching extension or protocol found.",
+        "acceptHandshakeAsServer - Wrong websocket version.",
+        "afterDecoding({}): {}",
+        "bad rsv RSV1: ",
+        "http resource descriptor must not be null",
+        "more than 125 octets",
+        "non control or continious frame expected",
+        "not an http header",
+        "too big to display",
+        "upgrade",
+        "websocket"
+      ],
+      "interesting_invokes": [
+        "Ljava/lang/Class;->getSimpleName()Ljava/lang/String;",
+        "Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I",
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Ljava/lang/Short;->parseShort(Ljava/lang/String;)S",
+        "Ljava/lang/String;->getBytes()[B",
+        "Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B",
+        "Ljava/nio/ByteBuffer;->get()B",
+        "Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;",
+        "Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;",
+        "Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;",
+        "Ljava/nio/ByteBuffer;->put([B I I)Ljava/nio/ByteBuffer;",
+        "Ljava/security/MessageDigest;->digest([B)[B",
+        "Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "l",
+          "strings": [
+            "Negative count"
+          ],
+          "put_calls": [
+            "Ljava/nio/ByteBuffer;->put([B I I)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put([B I I)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;"
+          ]
+        },
+        {
+          "method": "n",
+          "strings": [
+            "Unknown opcode ",
+            "Supplied opcode is invalid",
+            "too big to display",
+            "afterDecoding({}): {}",
+            "bad rsv RSV1: ",
+            " RSV2: ",
+            " RSV3: ",
+            "Negative count",
+            "Invalid frame: more than 125 octets",
+            "more than 125 octets"
+          ],
+          "put_calls": [
+            "Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put([B I I)Ljava/nio/ByteBuffer;"
+          ]
+        }
+      ]
+    },
+    "Lc0/i;": {
+      "total_methods": 7,
+      "routes": [
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.BOOLEAN_PROPERTY_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.BOUNDS_IN_WINDOW_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.CHECKED_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.CONTAINER_TITLE_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.EXPANDED_STATE_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.IS_REQUIRED_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ACTION_ID_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_END_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_FLAGS_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ID_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_START_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.STATE_DESCRIPTION_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SUPPLEMENTAL_DESCRIPTION_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.TOOLTIP_TEXT_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.UNIQUE_ID_KEY"
+      ],
+      "interesting_strings": [
+        "; [",
+        "; accessibilityDataSensitive: ",
+        "; boundsInParent: ",
+        "; boundsInScreen: ",
+        "; boundsInWindow: ",
+        "; checkable: ",
+        "; checked: ",
+        "; className: ",
+        "; clickable: ",
+        "; containerTitle: ",
+        "; contentDescription: ",
+        "; contextClickable: ",
+        "; enabled: ",
+        "; error: ",
+        "; expandedState: ",
+        "; fieldRequired: ",
+        "; focusable: ",
+        "; focused: ",
+        "; granularScrollingSupported: ",
+        "; importantForAccessibility: ",
+        "; isTextSelectable: ",
+        "; longClickable: ",
+        "; maxTextLength: ",
+        "; packageName: ",
+        "; password: ",
+        "; scrollable: ",
+        "; selected: ",
+        "; stateDescription: ",
+        "; supplementalDescription: ",
+        "; text: ",
+        "; tooltipText: ",
+        "; uniqueId: ",
+        "; viewIdResName: ",
+        "; visible: ",
+        "ACTION_ACCESSIBILITY_FOCUS",
+        "ACTION_CLEAR_ACCESSIBILITY_FOCUS",
+        "ACTION_CLEAR_FOCUS",
+        "ACTION_CLEAR_SELECTION",
+        "ACTION_CLICK",
+        "ACTION_COLLAPSE",
+        "ACTION_CONTEXT_CLICK",
+        "ACTION_COPY",
+        "ACTION_CUT",
+        "ACTION_DRAG_CANCEL",
+        "ACTION_DRAG_DROP",
+        "ACTION_DRAG_START",
+        "ACTION_EXPAND",
+        "ACTION_FOCUS",
+        "ACTION_HIDE_TOOLTIP",
+        "ACTION_IME_ENTER",
+        "ACTION_LONG_CLICK",
+        "ACTION_MOVE_WINDOW",
+        "ACTION_NEXT_AT_MOVEMENT_GRANULARITY",
+        "ACTION_NEXT_HTML_ELEMENT",
+        "ACTION_PAGE_DOWN",
+        "ACTION_PAGE_LEFT",
+        "ACTION_PAGE_RIGHT",
+        "ACTION_PAGE_UP",
+        "ACTION_PASTE",
+        "ACTION_PRESS_AND_HOLD",
+        "ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY",
+        "ACTION_PREVIOUS_HTML_ELEMENT",
+        "ACTION_SCROLL_BACKWARD",
+        "ACTION_SCROLL_DOWN",
+        "ACTION_SCROLL_FORWARD",
+        "ACTION_SCROLL_IN_DIRECTION",
+        "ACTION_SCROLL_LEFT",
+        "ACTION_SCROLL_RIGHT",
+        "ACTION_SCROLL_TO_POSITION",
+        "ACTION_SCROLL_UP",
+        "ACTION_SELECT",
+        "ACTION_SET_EXTENDED_SELECTION",
+        "ACTION_SET_PROGRESS",
+        "ACTION_SET_SELECTION",
+        "ACTION_SET_TEXT",
+        "ACTION_SHOW_ON_SCREEN",
+        "ACTION_SHOW_TOOLTIP",
+        "ACTION_UNKNOWN",
+        "COLLAPSED",
+        "FALSE",
+        "FULL",
+        "PARTIAL",
+        "TRUE",
+        "UNDEFINED",
+        "UNKNOWN",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.BOOLEAN_PROPERTY_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.BOUNDS_IN_WINDOW_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.CHECKED_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.CONTAINER_TITLE_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.EXPANDED_STATE_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.IS_REQUIRED_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ACTION_ID_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_END_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_FLAGS_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ID_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_START_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.STATE_DESCRIPTION_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.SUPPLEMENTAL_DESCRIPTION_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.TOOLTIP_TEXT_KEY",
+        "androidx.view.accessibility.AccessibilityNodeInfoCompat.UNIQUE_ID_KEY"
+      ],
+      "interesting_invokes": [
+        "Landroid/os/BaseBundle;->getBoolean(Ljava/lang/String;)Z",
+        "Landroid/os/BaseBundle;->getInt(Ljava/lang/String; I)I",
+        "Landroid/os/BaseBundle;->getInt(Ljava/lang/String;)I",
+        "Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;",
+        "Landroid/os/Bundle;->getCharSequence(Ljava/lang/String;)Ljava/lang/CharSequence;",
+        "Landroid/os/Bundle;->getIntegerArrayList(Ljava/lang/String;)Ljava/util/ArrayList;",
+        "Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;",
+        "Landroid/os/Bundle;->putIntegerArrayList(Ljava/lang/String; Ljava/util/ArrayList;)V",
+        "Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->getLabel()Ljava/lang/CharSequence;",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getActionList()Ljava/util/List;",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getBoundsInParent(Landroid/graphics/Rect;)V",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getBoundsInScreen(Landroid/graphics/Rect;)V",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getClassName()Ljava/lang/CharSequence;",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getContentDescription()Ljava/lang/CharSequence;",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getError()Ljava/lang/CharSequence;",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getExtras()Landroid/os/Bundle;",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getMaxTextLength()I",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getPackageName()Ljava/lang/CharSequence;",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getText()Ljava/lang/CharSequence;",
+        "Landroid/view/accessibility/AccessibilityNodeInfo;->getViewIdResourceName()Ljava/lang/String;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;",
+        "Ljava/util/List;->get(I)Ljava/lang/Object;"
+      ],
+      "json_put_patterns": []
+    },
+    "Lc0/a;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [
+        "ACCESSIBILITY_CLICKABLE_SPAN_ID"
+      ],
+      "interesting_invokes": [
+        "Landroid/os/BaseBundle;->putInt(Ljava/lang/String; I)V"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "onClick",
+          "strings": [
+            "ACCESSIBILITY_CLICKABLE_SPAN_ID"
+          ],
+          "put_calls": [
+            "Landroid/os/BaseBundle;->putInt(Ljava/lang/String; I)V"
+          ]
+        }
+      ]
+    },
+    "Lc0/b;": {
+      "total_methods": 0,
+      "routes": [],
+      "interesting_strings": [],
+      "interesting_invokes": [],
+      "json_put_patterns": []
+    },
+    "Lj2/c;": {
+      "total_methods": 10,
+      "routes": [],
+      "interesting_strings": [
+        " refuses handshake",
+        "BINARY",
+        "CLOSING",
+        "CONTINUOUS",
+        "Closing due to invalid data exception. Possible handshake rejection",
+        "Closing due to invalid data in frame",
+        "Closing due to invalid handshake",
+        "Closing due to invalid size of frame",
+        "Closing due to protocol error: draft {} refuses handshake",
+        "Closing due to protocol error: the handshake did finally not match",
+        "Closing due to protocol error: wrong http function",
+        "Closing since client was never connected",
+        "Closing web socket due to an error during frame processing",
+        "Don",
+        "Exception in onWebsocketClosing",
+        "Got error ",
+        "Got fatal error during frame processing",
+        "PING",
+        "PONG",
+        "Size representation not supported/specified",
+        "TEXT",
+        "afterEnconding({}): {}",
+        "draft ",
+        "generated frame is invalid",
+        "matched frame: {}",
+        "open using draft: {}",
+        "parameters must not be null",
+        "process({}): ({})",
+        "send frame: {}",
+        "the handshake did finally not match",
+        "too big to display",
+        "write({}): {}",
+        "wrong http function"
+      ],
+      "interesting_invokes": [
+        "Ljava/lang/Class;->getName()Ljava/lang/String;",
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/nio/ByteBuffer;->get()B",
+        "Ljava/nio/ByteBuffer;->get(I)B",
+        "Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;",
+        "Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;",
+        "Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;",
+        "Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "c",
+          "strings": [
+            "too big to display",
+            "process({}): ({})",
+            "draft ",
+            "wrong http function",
+            "Closing due to protocol error: wrong http function",
+            "Closing due to protocol error: the handshake did finally not match",
+            "the handshake did finally not match",
+            "Closing since client was never connected",
+            "Closing due to invalid data exception. Possible handshake rejection",
+            "Closing due to protocol error: draft {} refuses handshake",
+            " refuses handshake",
+            "Closing due to invalid handshake"
+          ],
+          "put_calls": [
+            "Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;"
+          ]
+        },
+        {
+          "method": "i",
+          "strings": [
+            "send frame: {}",
+            "too big to display",
+            "afterEnconding({}): {}",
+            "Size representation not supported/specified",
+            "CLOSING",
+            "PONG",
+            "PING",
+            "BINARY",
+            "TEXT",
+            "CONTINUOUS",
+            "Don"
+          ],
+          "put_calls": [
+            "Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->putInt(I)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(B)Ljava/nio/ByteBuffer;",
+            "Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;"
+          ]
+        }
+      ]
+    },
+    "Lj2/a;": {
+      "total_methods": 3,
+      "routes": [],
+      "interesting_strings": [
+        "AppCompat recreation",
+        "Unable to stop"
+      ],
+      "interesting_invokes": [
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;"
+      ],
+      "json_put_patterns": []
+    },
+    "Lt2/d;": {
+      "total_methods": 8,
+      "routes": [],
+      "interesting_strings": [
+        " by your slf4j binding is not compatible with ",
+        "\"; computed name: ",
+        ") of logging calls during the initialization phase have been intercepted and are",
+        "2.0",
+        "2.0.99",
+        "A SLF4J service provider failed to instantiate:\n",
+        "A number (",
+        "Actual provider is of type [",
+        "Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.",
+        "Class path contains multiple SLF4J providers.",
+        "Defaulting to no-operation (NOP) logger implementation",
+        "Delegate logger cannot be null at this state.",
+        "Detected logger name mismatch. Given name: ",
+        "Error getting resources from path",
+        "Failed to find org.slf4j.helpers.Util or its caller in the stack; this should not happen",
+        "Failed to instantiate SLF4J LoggerFactory",
+        "Found provider [",
+        "Ignoring binding found at [",
+        "No SLF4J providers were found.",
+        "Reported exception:",
+        "See also https://www.slf4j.org/codes.html#replay",
+        "See also https://www.slf4j.org/codes.html#substituteLogger",
+        "See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.",
+        "See https://www.slf4j.org/codes.html#loggerNameMismatch for an explanation",
+        "See https://www.slf4j.org/codes.html#multiple_bindings for an explanation.",
+        "See https://www.slf4j.org/codes.html#noProviders for further details.",
+        "See https://www.slf4j.org/codes.html#version_mismatch for further details.",
+        "The following set of substitute loggers may have been accessed",
+        "The requested version ",
+        "Unexpected initialization failure",
+        "Unexpected problem occured during version sanity check",
+        "Unreachable code",
+        "during the initialization phase. Logging calls during this",
+        "loggers will work as normally expected.",
+        "now being replayed. These are subject to the filtering rules of the underlying logging system.",
+        "org.slf4j.LoggerFactory in failed state. Original exception was thrown EARLIER. See also https://www.slf4j.org/codes.html#unsuccessfulInit",
+        "org/slf4j/impl/StaticLoggerBinder.class",
+        "phase were not honored. However, subsequent logging calls to these",
+        "slf4j.detectLoggerNameMismatch",
+        "true"
+      ],
+      "interesting_invokes": [
+        "Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;",
+        "Ljava/lang/Class;->getName()Ljava/lang/String;",
+        "Ljava/lang/ClassLoader;->getResources(Ljava/lang/String;)Ljava/util/Enumeration;",
+        "Ljava/lang/ClassLoader;->getSystemResources(Ljava/lang/String;)Ljava/util/Enumeration;",
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;",
+        "Ljava/lang/System;->getSecurityManager()Ljava/lang/SecurityManager;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;",
+        "Lt2/b;->getName()Ljava/lang/String;",
+        "Lv2/f;->getClassContext()[Ljava/lang/Class;"
+      ],
+      "json_put_patterns": []
+    },
+    "Lt2/a;": {
+      "total_methods": 0,
+      "routes": [],
+      "interesting_strings": [],
+      "interesting_invokes": [],
+      "json_put_patterns": []
+    },
+    "Lv2/g;": {
+      "total_methods": 56,
+      "routes": [],
+      "interesting_strings": [
+        ".font",
+        "Cannot read metadata.",
+        "Invalid position: ",
+        "Pomelo package too large",
+        "SLF4J: ",
+        "error in parsing ",
+        "invalid orientation",
+        "negative Pomelo id",
+        "negative varint",
+        "protobuf field too large",
+        "protobuf field zero",
+        "truncated Pomelo body",
+        "truncated Pomelo package",
+        "truncated protobuf field",
+        "truncated protobuf varint",
+        "unsupported protobuf wire type ",
+        "一手价必须大于 0",
+        "不支持的开启数量",
+        "成交数量必须是 100 的整数倍",
+        "数量必须是 100 的整数倍",
+        "未知矿脉类型",
+        "订单号不正确",
+        "订单总价不正确",
+        "请选择作物",
+        "请选择订单模式"
+      ],
+      "interesting_invokes": [
+        "Landroid/content/Context;->getCacheDir()Ljava/io/File;",
+        "Landroid/content/Context;->getColor(I)I",
+        "Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;",
+        "Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;",
+        "Landroid/content/Context;->getPackageName()Ljava/lang/String;",
+        "Landroid/content/Context;->getResources()Landroid/content/res/Resources;",
+        "Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;",
+        "Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;",
+        "Landroid/content/pm/PackageManager;->getPackagesForUid(I)[Ljava/lang/String;",
+        "Landroid/content/res/Resources;->getResourceName(I)Ljava/lang/String;",
+        "Landroid/content/res/Resources;->openRawResource(I)Ljava/io/InputStream;",
+        "Landroid/content/res/TypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;",
+        "Landroid/content/res/TypedArray;->getResourceId(I I)I",
+        "Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;",
+        "Landroid/graphics/Paint;->getFontMetricsInt(Landroid/graphics/Paint$FontMetricsInt;)I",
+        "Landroid/icu/text/DecimalFormatSymbols;->getInstance(Ljava/util/Locale;)Landroid/icu/text/DecimalFormatSymbols;",
+        "Landroid/os/Binder;->getCallingUid()I",
+        "Landroid/os/ParcelFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;",
+        "Landroid/view/View;->getContext()Landroid/content/Context;",
+        "Landroid/view/View;->getLayoutDirection()I",
+        "Landroid/view/View;->getPaddingBottom()I",
+        "Landroid/view/View;->getPaddingLeft()I",
+        "Landroid/view/View;->getPaddingRight()I",
+        "Landroid/view/View;->getPaddingTop()I",
+        "Landroid/view/View;->getParent()Landroid/view/ViewParent;",
+        "Landroid/view/View;->getTextDirection()I",
+        "Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;",
+        "Landroid/widget/TextView;->getBreakStrategy()I",
+        "Landroid/widget/TextView;->getHyphenationFrequency()I",
+        "Landroid/widget/TextView;->getIncludeFontPadding()Z",
+        "Landroid/widget/TextView;->getInputType()I",
+        "Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;",
+        "Landroid/widget/TextView;->getTextLocale()Ljava/util/Locale;",
+        "Landroid/widget/TextView;->getTransformationMethod()Landroid/text/method/TransformationMethod;",
+        "Landroid/widget/TextView;->setLineSpacing(F F)V",
+        "Landroid/widget/TextView;->setPadding(I I I I)V",
+        "Lb0/i;->i(Lj/e1;)Landroid/text/PrecomputedText$Params;",
+        "Lb0/i;->k(Landroid/widget/TextView; I)V",
+        "Lb0/o;->c(Landroid/widget/TextView; I I)V",
+        "Le0/i;-><init>(Landroid/view/ActionMode$Callback; Landroid/widget/TextView;)V",
+        "Ljava/io/ByteArrayInputStream;-><init>([B)V",
+        "Ljava/io/ByteArrayOutputStream;-><init>()V",
+        "Ljava/io/ByteArrayOutputStream;->close()V",
+        "Ljava/io/ByteArrayOutputStream;->toByteArray()[B",
+        "Ljava/io/ByteArrayOutputStream;->write(I)V",
+        "Ljava/io/ByteArrayOutputStream;->write([B I I)V",
+        "Ljava/io/FileInputStream;-><init>(Ljava/io/FileDescriptor;)V",
+        "Ljava/io/FileInputStream;->close()V",
+        "Ljava/io/FileInputStream;->getChannel()Ljava/nio/channels/FileChannel;",
+        "Ljava/io/FileOutputStream;-><init>(Ljava/io/File; Z)V"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "h",
+          "strings": [
+            "未知矿脉类型"
+          ],
+          "put_calls": [
+            "Ljava/io/ByteArrayOutputStream;-><init>()V",
+            "Ljava/io/ByteArrayOutputStream;->write(I)V",
+            "Ljava/io/ByteArrayOutputStream;->toByteArray()[B"
+          ]
+        },
+        {
+          "method": "k0",
+          "strings": [
+            "negative varint"
+          ],
+          "put_calls": [
+            "Ljava/io/ByteArrayOutputStream;-><init>()V",
+            "Ljava/io/ByteArrayOutputStream;->write(I)V",
+            "Ljava/io/ByteArrayOutputStream;->write(I)V",
+            "Ljava/io/ByteArrayOutputStream;->toByteArray()[B"
+          ]
+        }
+      ]
+    },
+    "Lt1/a;": {
+      "total_methods": 8,
+      "routes": [],
+      "interesting_strings": [
+        "-----BEGIN PUBLIC KEY-----",
+        "-----END PUBLIC KEY-----",
+        "/+$",
+        "1.2.3 (20)",
+        "AES",
+        "AES/GCM/NoPadding",
+        "Cache-Control",
+        "MGF1",
+        "Pragma",
+        "RSA",
+        "RSA/ECB/OAEPWithSHA-256AndMGF1Padding",
+        "SHA-256",
+        "SSE 加密事件 IV 无效",
+        "SSE 加密事件校验失败",
+        "X-XK-App-Version",
+        "X-XK-Client-Id",
+        "X-XK-Crypto-Version",
+        "X-XK-Encrypted",
+        "X-XK-Key",
+        "X-XK-Nonce",
+        "X-XK-Request-Target",
+        "X-XK-Server-Time",
+        "X-XK-Timestamp",
+        "\\s+",
+        "ciphertext",
+        "connectionId",
+        "connection_id",
+        "error",
+        "eventId",
+        "eventType",
+        "event_id",
+        "event_type",
+        "expired crypto timestamp",
+        "http",
+        "https",
+        "no-cache",
+        "no-store",
+        "nonce",
+        "timestamp",
+        "version",
+        "不允许的网络协议：",
+        "加密响应 IV 无效",
+        "加密响应校验失败",
+        "服务端未返回加密响应"
+      ],
+      "interesting_invokes": [
+        "Ljava/lang/Long;->parseLong(Ljava/lang/String;)J",
+        "Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B",
+        "Ljava/net/HttpURLConnection;->getResponseCode()I",
+        "Ljava/net/HttpURLConnection;->setInstanceFollowRedirects(Z)V",
+        "Ljava/net/URL;->getFile()Ljava/lang/String;",
+        "Ljava/net/URL;->getProtocol()Ljava/lang/String;",
+        "Ljava/net/URLConnection;->getHeaderField(Ljava/lang/String;)Ljava/lang/String;",
+        "Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String; Ljava/lang/String;)V",
+        "Ljava/net/URLConnection;->setUseCaches(Z)V",
+        "Ljava/security/KeyFactory;->getInstance(Ljava/lang/String;)Ljava/security/KeyFactory;",
+        "Ljavax/crypto/Cipher;->getInstance(Ljava/lang/String;)Ljavax/crypto/Cipher;",
+        "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+        "Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;",
+        "Lorg/json/JSONObject;->has(Ljava/lang/String;)Z",
+        "Lorg/json/JSONObject;->optInt(Ljava/lang/String; I)I",
+        "Lorg/json/JSONObject;->optLong(Ljava/lang/String; J)J",
+        "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+        "Lt1/a;->d(Ljava/net/HttpURLConnection;)V"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "b",
+          "strings": [
+            "X-XK-Encrypted",
+            "expired crypto timestamp",
+            "error",
+            "X-XK-Server-Time",
+            "服务端未返回加密响应",
+            "version",
+            "timestamp",
+            "nonce",
+            "iv",
+            "ciphertext",
+            "AES/GCM/NoPadding",
+            "AES",
+            "加密响应 IV 无效",
+            "加密响应校验失败"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+            "Lorg/json/JSONObject;->optInt(Ljava/lang/String; I)I",
+            "Lorg/json/JSONObject;->optLong(Ljava/lang/String; J)J",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;"
+          ]
+        },
+        {
+          "method": "c",
+          "strings": [
+            "connectionId",
+            "connection_id",
+            "event_id",
+            "eventId",
+            "eventType",
+            "event_type",
+            "version",
+            "iv",
+            "ciphertext",
+            "AES/GCM/NoPadding",
+            "AES",
+            "2\n",
+            "SSE 加密事件 IV 无效",
+            "SSE 加密事件校验失败"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->has(Ljava/lang/String;)Z",
+            "Lorg/json/JSONObject;->optLong(Ljava/lang/String; J)J",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->optInt(Ljava/lang/String; I)I",
+            "Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;"
+          ]
+        }
+      ]
+    },
+    "Lt1/b;": {
+      "total_methods": 49,
+      "routes": [
+        "android.text.EmojiConsistency",
+        "androidx.content.action.LOAD_EMOJI_FONT"
+      ],
+      "interesting_strings": [
+        "#E5AC00",
+        "#FF0000",
+        "%.0f",
+        "%.1f",
+        "Package manager required to locate emoji font provider",
+        "TRACE_TAG_APP",
+        "android.text.EmojiConsistency",
+        "androidx.content.action.LOAD_EMOJI_FONT",
+        "boolean",
+        "byte",
+        "char",
+        "client_id",
+        "createFromFontInfoWithFallback must only be called on API 29+",
+        "double",
+        "emojicompat-emoji-font",
+        "float",
+        "getEmojiConsistencySet",
+        "int",
+        "isTagEnabled",
+        "long",
+        "mOnKeyListener",
+        "mobile_client_identity",
+        "onMenuKeyEvent",
+        "short",
+        "type needs to be >= FIRST and <= LAST, type=",
+        "void",
+        "作物 ",
+        "农场概览缺少主体数据",
+        "天山雪莲"
+      ],
+      "interesting_invokes": [
+        "Landroid/app/Activity;->getActionBar()Landroid/app/ActionBar;",
+        "Landroid/app/Activity;->getWindow()Landroid/view/Window;",
+        "Landroid/app/Dialog;->getWindow()Landroid/view/Window;",
+        "Landroid/content/Context;->getApplicationContext()Landroid/content/Context;",
+        "Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;",
+        "Landroid/content/Context;->getResources()Landroid/content/res/Resources;",
+        "Landroid/content/Context;->getSharedPreferences(Ljava/lang/String; I)Landroid/content/SharedPreferences;",
+        "Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;",
+        "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;",
+        "Landroid/content/SharedPreferences;->getString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+        "Landroid/content/res/Resources;->getColorStateList(I Landroid/content/res/Resources$Theme;)Landroid/content/res/ColorStateList;",
+        "Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;",
+        "Landroid/content/res/Resources;->getValue(I Landroid/util/TypedValue; Z)V",
+        "Landroid/content/res/Resources;->getXml(I)Landroid/content/res/XmlResourceParser;",
+        "Landroid/content/res/TypedArray;->getBoolean(I Z)Z",
+        "Landroid/content/res/TypedArray;->getInt(I I)I",
+        "Landroid/util/SparseArray;-><init>()V",
+        "Landroid/util/SparseArray;->append(I Ljava/lang/Object;)V",
+        "Landroid/util/SparseArray;->get(I)Ljava/lang/Object;",
+        "Landroid/util/SparseArray;->indexOfKey(I)I",
+        "Landroid/util/SparseArray;->remove(I)V",
+        "Landroid/util/SparseArray;->removeAt(I)V",
+        "Landroid/util/SparseArray;->size()I",
+        "Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;",
+        "Landroid/view/KeyEvent;->getAction()I",
+        "Landroid/view/KeyEvent;->getKeyCode()I",
+        "Landroid/view/View;->getKeyDispatcherState()Landroid/view/KeyEvent$DispatcherState;",
+        "Landroid/view/View;->getTag(I)Ljava/lang/Object;",
+        "Landroid/view/Window;->getDecorView()Landroid/view/View;",
+        "Landroid/widget/EdgeEffect;->onPull(F F)V",
+        "Le0/c;->b(Landroid/widget/EdgeEffect;)F",
+        "Le0/c;->c(Landroid/widget/EdgeEffect; F F)F",
+        "Ljava/io/File;->getPath()Ljava/lang/String;",
+        "Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;",
+        "Ljava/lang/Class;->getField(Ljava/lang/String;)Ljava/lang/reflect/Field;",
+        "Ljava/lang/Class;->getMethod(Ljava/lang/String; [Ljava/lang/Class;)Ljava/lang/reflect/Method;",
+        "Ljava/lang/Class;->getName()Ljava/lang/String;",
+        "Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D",
+        "Ljava/lang/Long;->parseLong(Ljava/lang/String;)J",
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;",
+        "Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;",
+        "Ljava/lang/ref/Reference;->get()Ljava/lang/Object;",
+        "Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/lang/reflect/Field;->getLong(Ljava/lang/Object;)J",
+        "Ljava/util/AbstractMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;",
+        "Ljava/util/EnumMap;->get(Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/EnumMap;->put(Ljava/lang/Enum; Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/List;->get(I)Ljava/lang/Object;"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "O",
+          "strings": [
+            "mobile_client_identity",
+            "client_id",
+            "client_id"
+          ],
+          "put_calls": [
+            "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;"
+          ]
+        },
+        {
+          "method": "z",
+          "strings": [
+            "农场概览缺少主体数据"
+          ],
+          "put_calls": [
+            "Ljava/util/AbstractMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;"
+          ]
+        }
+      ]
+    },
+    "Lt1/c;": {
+      "total_methods": 7,
+      "routes": [],
+      "interesting_strings": [
+        "/public/battle/stream/v2?version_code=20",
+        "1.2.3 (20)",
+        "Accept",
+        "GET",
+        "HTTP ",
+        "X-XK-App-Version",
+        "X-XK-Client-Id",
+        "X-XK-Crypto-Version",
+        "X-XK-Key",
+        "X-XK-Nonce",
+        "X-XK-Request-Target",
+        "X-XK-Timestamp",
+        "data:",
+        "event:",
+        "http://zangx.top/api/xk",
+        "id:",
+        "last_event_id",
+        "mobile-event-stream",
+        "mobile_event_stream",
+        "stream ended",
+        "text/event-stream"
+      ],
+      "interesting_invokes": [
+        "Landroid/content/Context;->getApplicationContext()Landroid/content/Context;",
+        "Landroid/content/Context;->getSharedPreferences(Ljava/lang/String; I)Landroid/content/SharedPreferences;",
+        "Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String; J)Landroid/content/SharedPreferences$Editor;",
+        "Landroid/content/SharedPreferences;->getLong(Ljava/lang/String; J)J",
+        "Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream; Ljava/nio/charset/Charset;)V",
+        "Ljava/lang/Long;->parseLong(Ljava/lang/String;)J",
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/net/HttpURLConnection;->disconnect()V",
+        "Ljava/net/HttpURLConnection;->getResponseCode()I",
+        "Ljava/net/HttpURLConnection;->setRequestMethod(Ljava/lang/String;)V",
+        "Ljava/net/URL;->getFile()Ljava/lang/String;",
+        "Ljava/net/URL;->openConnection()Ljava/net/URLConnection;",
+        "Ljava/net/URLConnection;->getInputStream()Ljava/io/InputStream;",
+        "Ljava/net/URLConnection;->setConnectTimeout(I)V",
+        "Ljava/net/URLConnection;->setReadTimeout(I)V",
+        "Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String; Ljava/lang/String;)V",
+        "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+        "Lp1/c;->a(Ljava/lang/String; Lorg/json/JSONObject;)V",
+        "Lt1/a;->d(Ljava/net/HttpURLConnection;)V"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "a",
+          "strings": [
+            "/public/battle/stream/v2?version_code=20",
+            "http://zangx.top/api/xk",
+            "GET",
+            "Accept",
+            "text/event-stream",
+            "last_event_id",
+            "Last-Event-ID",
+            "X-XK-Client-Id",
+            "X-XK-App-Version",
+            "1.2.3 (20)",
+            "X-XK-Crypto-Version",
+            "X-XK-Key",
+            "X-XK-Nonce",
+            "X-XK-Timestamp",
+            "X-XK-Request-Target",
+            "event:",
+            "id:",
+            "data:",
+            "stream ended",
+            "HTTP "
+          ],
+          "put_calls": [
+            "Ljava/net/URLConnection;->getInputStream()Ljava/io/InputStream;",
+            "Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream; Ljava/nio/charset/Charset;)V",
+            "Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V",
+            "Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String; J)Landroid/content/SharedPreferences$Editor;",
+            "Lp1/c;->a(Ljava/lang/String; Lorg/json/JSONObject;)V"
+          ]
+        }
+      ]
+    },
+    "Lw1/k;": {
+      "total_methods": 31,
+      "routes": [],
+      "interesting_strings": [
+        " 个钻石",
+        " 个钻石，正在确认结果",
+        " 块空田，等待补充种子",
+        " 块，种植 ",
+        " 秒后重试",
+        " 粒种子抢购",
+        " 粒种子抢购，正在确认结果",
+        "auto_clear",
+        "auto_diamond",
+        "auto_diamond_target",
+        "auto_dog_food",
+        "auto_fertilize",
+        "auto_pest",
+        "auto_seed",
+        "auto_seed_target",
+        "auto_seed_time_seconds",
+        "auto_water",
+        "auto_weed",
+        "automation_logs_v1",
+        "clear:",
+        "clear_fruit_",
+        "clear_quality_",
+        "disaster_fruit_",
+        "enabled",
+        "farm_automation",
+        "fertilize:",
+        "fertilize_fruit_",
+        "fertilize_quality_",
+        "level",
+        "message",
+        "sow_quality_",
+        "timestamp",
+        "个人抢购额度已用完",
+        "今日个人抢购额度已用完",
+        "今日自动抢购种子目标已完成",
+        "全服暂无剩余种子，继续等待",
+        "农场自动化未开启",
+        "已快速提交 ",
+        "已快速提交兑换 ",
+        "快速抢购暂未提交成功",
+        "暂未获取到限购种子信息",
+        "本轮收获 ",
+        "检测到成熟作物，准备收获",
+        "正在同时提交钻石兑换与种子抢购",
+        "正在快速提交 ",
+        "正在检查田地",
+        "正在自动兑换 ",
+        "田地正常，下一阶段约 ",
+        "田地正常，等待可执行操作",
+        "田地阶段同步中",
+        "等待自动兑换钻石后继续抢购",
+        "自动兑换钻石 ",
+        "自动兑换钻石失败",
+        "自动抢购种子失败",
+        "获取集市库存失败",
+        "钻石余额不足，已停止今日自动抢购",
+        "限购种子全服库存已抢完",
+        "集市目标尚未完成",
+        "，1 秒后重试"
+      ],
+      "interesting_invokes": [
+        "Landroid/content/Context;->getApplicationContext()Landroid/content/Context;",
+        "Landroid/content/Context;->getSharedPreferences(Ljava/lang/String; I)Landroid/content/SharedPreferences;",
+        "Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String; Z)Landroid/content/SharedPreferences$Editor;",
+        "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;",
+        "Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String; Z)Z",
+        "Landroid/content/SharedPreferences;->getInt(Ljava/lang/String; I)I",
+        "Landroid/content/SharedPreferences;->getString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/lang/ref/Reference;->get()Ljava/lang/Object;",
+        "Ljava/util/Calendar;->get(I)I",
+        "Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;",
+        "Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;",
+        "Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;",
+        "Lorg/json/JSONArray;-><init>()V",
+        "Lorg/json/JSONArray;-><init>(Ljava/lang/String;)V",
+        "Lorg/json/JSONArray;->length()I",
+        "Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;",
+        "Lorg/json/JSONArray;->put(Ljava/lang/Object;)Lorg/json/JSONArray;",
+        "Lorg/json/JSONArray;->toString()Ljava/lang/String;",
+        "Lorg/json/JSONObject;-><init>()V",
+        "Lorg/json/JSONObject;->optLong(Ljava/lang/String; J)J",
+        "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; J)Lorg/json/JSONObject;",
+        "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;"
+      ],
+      "json_put_patterns": [
+        {
+          "method": "<init>",
+          "strings": [
+            "农场自动化未开启",
+            "farm_automation",
+            "automation_logs_v1",
+            "message",
+            "timestamp",
+            "level",
+            "状态",
+            "automation_logs_v1"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;",
+            "Lorg/json/JSONObject;->optLong(Ljava/lang/String; J)J",
+            "Lorg/json/JSONObject;->optString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;"
+          ]
+        },
+        {
+          "method": "B",
+          "strings": [
+            "enabled",
+            "状态"
+          ],
+          "put_calls": [
+            "Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String; Z)Landroid/content/SharedPreferences$Editor;"
+          ]
+        },
+        {
+          "method": "b",
+          "strings": [
+            "状态",
+            "timestamp",
+            "level",
+            "message",
+            "automation_logs_v1"
+          ],
+          "put_calls": [
+            "Lorg/json/JSONObject;-><init>()V",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; J)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONObject;->put(Ljava/lang/String; Ljava/lang/Object;)Lorg/json/JSONObject;",
+            "Lorg/json/JSONArray;->put(Ljava/lang/Object;)Lorg/json/JSONArray;",
+            "Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;"
+          ]
+        }
+      ]
+    },
+    "Lw1/f;": {
+      "total_methods": 21,
+      "routes": [],
+      "interesting_strings": [
+        " · 近15期 ",
+        " 晶体",
+        " 期下注失败，等待下一期（",
+        " 期下注结果待确认，本期不会重复提交",
+        " 期二次判断无可用星球，保持当前房间",
+        " 期倒计时 ",
+        " 期已下注，倒计时 ",
+        " 期已参与，等待开奖",
+        " 期已跳过，等待下一期",
+        " 期开奖结算中",
+        " 期恢复",
+        " 期正在分笔提交下注",
+        " 期正在按最新策略检查跳房",
+        " 期正在按最新策略跳房",
+        " 期正在提交 ",
+        " 秒时重新选房",
+        " 秒，等待参与",
+        "/3）",
+        "/3）\n",
+        "arena-automation",
+        "battle.automation",
+        "countdown",
+        "result",
+        "settling",
+        "下注结果待确认",
+        "下注连接中断，正在自动恢复",
+        "亏损上限",
+        "会员授权已失效，竞技场自动化已停止",
+        "倍投序列格式错误，请使用 0.1 精度的正数",
+        "固定星球",
+        "固定金额格式错误，请使用 0.1 精度的正数",
+        "已达到",
+        "已连续",
+        "服务不可用",
+        "服务不可用，农场自动化已停止",
+        "本期下注失败，已跳过；下一期将继续（",
+        "游戏连接中断，正在自动恢复",
+        "滚雪球金额格式错误，请使用 0.1 精度的正数",
+        "爆后定投·",
+        "登录状态已失效，自动下注已停止",
+        "盈利目标",
+        "网络请求失败",
+        "自动运行中，等待下一期开局",
+        "自动运行中，等待获取当前期号",
+        "自动运行已停止",
+        "自动运行已暂停，将在第 ",
+        "自动运行未启动",
+        "触发，剩余 ",
+        "请先设置倍投序列",
+        "跟爆 ",
+        "跟龙 ",
+        "连续 3 期下注失败，自动运行已停止\n",
+        "金额第 ",
+        "（近50期样本）",
+        "，暂停 ",
+        "，自动下注已终止"
+      ],
+      "interesting_invokes": [
+        "Landroid/content/Context;->getApplicationContext()Landroid/content/Context;",
+        "Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D",
+        "Ljava/lang/Object;->getClass()Ljava/lang/Class;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;",
+        "Ljava/lang/ref/Reference;->get()Ljava/lang/Object;",
+        "Ljava/util/ArrayList;->get(I)Ljava/lang/Object;",
+        "Ljava/util/List;->get(I)Ljava/lang/Object;",
+        "Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;"
+      ],
+      "json_put_patterns": []
+    },
+    "Lw1/h;": {
+      "total_methods": 2,
+      "routes": [],
+      "interesting_strings": [
+        " 块田",
+        " 块田安排随机延时",
+        " 块田已",
+        " 块田已在",
+        " 块田已种植",
+        " 块田已重新种植",
+        " 块田的",
+        " 块田种植",
+        " 块田重新种植",
+        "auto_dog_food",
+        "clear",
+        "clear_delay_minutes",
+        "farm.automation",
+        "fertilize",
+        "fertilize_delay_minutes",
+        "fertilize_growth_stage",
+        "fertilize_skip_under_two_hours",
+        "fertilize_sprout_stage",
+        "planting is not mature",
+        "会员授权已失效，农场自动化已停止",
+        "农场检查失败，稍后重试",
+        "农场检查失败：",
+        "农场自动化恢复失败，请打开软件后重新开启",
+        "准备检查田地",
+        "发芽期",
+        "后台农场自动化已恢复",
+        "已为 ",
+        "已收获第 ",
+        "已铲除第 ",
+        "正在为第 ",
+        "正在收获第 ",
+        "正在铲除第 ",
+        "游戏连接已断开，请手动重连后重新开启农场自动化",
+        "生长期",
+        "看护犬已到期，正在自动喂狗粮",
+        "看护犬已自动喂食并激活",
+        "自动检查异常，稍后重试"
+      ],
+      "interesting_invokes": [
+        "Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String; Z)Z",
+        "Landroid/content/SharedPreferences;->getInt(Ljava/lang/String; I)I",
+        "Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;",
+        "Ljava/lang/Throwable;->getMessage()Ljava/lang/String;"
+      ],
+      "json_put_patterns": []
+    }
+  },
+  "all_pomelo_routes": {
+    "proxy.account.assetrecord": [
+      {
+        "class": "Lq1/j;",
+        "method": "Y"
+      }
+    ],
+    "proxy.account.fastlogin": [
+      {
+        "class": "Lq1/m;",
+        "method": "i"
+      }
+    ],
+    "proxy.account.getimagecaptcha": [
+      {
+        "class": "Lq1/j;",
+        "method": "D"
+      }
+    ],
+    "proxy.account.gift": [
+      {
+        "class": "Lq1/j;",
+        "method": "X"
+      }
+    ],
+    "proxy.account.giftfeerate": [
+      {
+        "class": "Lq1/j;",
+        "method": "X"
+      },
+      {
+        "class": "Lq1/j;",
+        "method": "f0"
+      }
+    ],
+    "proxy.account.keyexchangefinish": [
+      {
+        "class": "Lq1/m;",
+        "method": "h"
+      }
+    ],
+    "proxy.account.keyexchangestart": [
+      {
+        "class": "Lq1/m;",
+        "method": "h"
+      }
+    ],
+    "proxy.account.login": [
+      {
+        "class": "Lq1/m;",
+        "method": "l"
+      }
+    ],
+    "proxy.account.sendverificationcode": [
+      {
+        "class": "Lq1/m;",
+        "method": "v"
+      }
+    ],
+    "proxy.account.userinfo": [
+      {
+        "class": "Lq1/j;",
+        "method": "X"
+      },
+      {
+        "class": "Lq1/j;",
+        "method": "Z"
+      }
+    ],
+    "proxy.bag.list": [
+      {
+        "class": "Lq1/j;",
+        "method": "M0"
+      }
+    ],
+    "proxy.battle.record": [
+      {
+        "class": "Lq1/j;",
+        "method": "E0"
+      }
+    ],
+    "proxy.battle.stakeratio": [
+      {
+        "class": "Lq1/j;",
+        "method": "J0"
+      }
+    ],
+    "proxy.battle.switchroom": [
+      {
+        "class": "Lq1/j;",
+        "method": "J0"
+      },
+      {
+        "class": "Lq1/j;",
+        "method": "X0"
+      }
+    ],
+    "proxy.exchange.cancelorder": [
+      {
+        "class": "Lq1/j;",
+        "method": "P"
+      }
+    ],
+    "proxy.exchange.createorder": [
+      {
+        "class": "Lq1/j;",
+        "method": "h0"
+      }
+    ],
+    "proxy.exchange.farmboard": [
+      {
+        "class": "Lq1/j;",
+        "method": "j"
+      }
+    ],
+    "proxy.exchange.listorders": [
+      {
+        "class": "Lq1/j;",
+        "method": "B"
+      }
+    ],
+    "proxy.exchange.mytrades": [
+      {
+        "class": "Lq1/j;",
+        "method": "f"
+      }
+    ],
+    "proxy.exchange.orderdetail": [
+      {
+        "class": "Lq1/j;",
+        "method": "e0"
+      }
+    ],
+    "proxy.exchange.pricepoints": [
+      {
+        "class": "Lq1/j;",
+        "method": "k0"
+      }
+    ],
+    "proxy.exchange.takeorder": [
+      {
+        "class": "Lq1/j;",
+        "method": "n"
+      }
+    ],
+    "proxy.farm.activatedogbuff": [
+      {
+        "class": "Lq1/j;",
+        "method": "m0"
+      }
+    ],
+    "proxy.farm.activatestatue": [
+      {
+        "class": "Lq1/j;",
+        "method": "O"
+      }
+    ],
+    "proxy.farm.clearplot": [
+      {
+        "class": "Lq1/j;",
+        "method": "w"
+      }
+    ],
+    "proxy.farm.convert": [
+      {
+        "class": "Lq1/j;",
+        "method": "N"
+      },
+      {
+        "class": "Lq1/j;",
+        "method": "h"
+      }
+    ],
+    "proxy.farm.convertview": [
+      {
+        "class": "Lq1/j;",
+        "method": "c0"
+      }
+    ],
+    "proxy.farm.feeddoghouse": [
+      {
+        "class": "Lq1/j;",
+        "method": "k"
+      }
+    ],
+    "proxy.farm.harvest": [
+      {
+        "class": "Lq1/j;",
+        "method": "d"
+      }
+    ],
+    "proxy.farm.overview": [
+      {
+        "class": "Lq1/j;",
+        "method": "N0"
+      }
+    ],
+    "proxy.farm.shopitem": [
+      {
+        "class": "Lq1/j;",
+        "method": "b0"
+      },
+      {
+        "class": "Lq1/j;",
+        "method": "p"
+      }
+    ],
+    "proxy.farm.shopview": [
+      {
+        "class": "Lq1/j;",
+        "method": "c0"
+      }
+    ],
+    "proxy.farm.sow": [
+      {
+        "class": "Lq1/j;",
+        "method": "C"
+      }
+    ],
+    "proxy.farm.upgradehouse": [
+      {
+        "class": "Lq1/j;",
+        "method": "b"
+      }
+    ],
+    "proxy.farm.upgradeplot": [
+      {
+        "class": "Lq1/j;",
+        "method": "t"
+      }
+    ],
+    "proxy.farm.usedisastertool": [
+      {
+        "class": "Lq1/j;",
+        "method": "l0"
+      }
+    ],
+    "proxy.farm.usefertilizer": [
+      {
+        "class": "Lq1/j;",
+        "method": "z"
+      }
+    ],
+    "proxy.gamehall.gameenter": [
+      {
+        "class": "Lq1/j;",
+        "method": "E0"
+      }
+    ],
+    "proxy.gamehall.gamelist": [
+      {
+        "class": "Lq1/j;",
+        "method": "E0"
+      }
+    ],
+    "proxy.mail.claimall": [
+      {
+        "class": "Lq1/j;",
+        "method": "S"
+      }
+    ],
+    "proxy.mail.detail": [
+      {
+        "class": "Lq1/j;",
+        "method": "I"
+      }
+    ],
+    "proxy.mail.list": [
+      {
+        "class": "Lq1/j;",
+        "method": "V"
+      }
+    ],
+    "proxy.mine.claimkeys": [
+      {
+        "class": "Lq1/j;",
+        "method": "a"
+      }
+    ],
+    "proxy.mine.claimproduction": [
+      {
+        "class": "Lq1/j;",
+        "method": "l"
+      }
+    ],
+    "proxy.mine.list": [
+      {
+        "class": "Lq1/j;",
+        "method": "O0"
+      }
+    ],
+    "proxy.mine.opens": [
+      {
+        "class": "Lq1/j;",
+        "method": "e"
+      }
+    ],
+    "proxy.petprodline.claimproduction": [
+      {
+        "class": "Lq1/j;",
+        "method": "x"
+      }
+    ],
+    "proxy.petprodline.totalproduction": [
+      {
+        "class": "Lq1/j;",
+        "method": "P0"
+      }
+    ]
+  },
+  "total_routes": 48
+}
